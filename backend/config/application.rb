@@ -29,6 +29,8 @@ module Backend
     # Skip views, helpers and assets when generating a new resource.
     config.api_only = true
 
+    config.hosts << "5541-175-208-192-197.ngrok-free.app"
+
     config.middleware.insert_before 0, Rack::Cors do
       allow do
         origins "*"

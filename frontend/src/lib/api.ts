@@ -12,7 +12,7 @@ import type {
 /**
  * The base URL for the API
  */
-const API_BASE = "http://localhost:3000";
+const API_BASE = "http://5541-175-208-192-197.ngrok-free.app";
 
 /**
  * Make a request to the API.
